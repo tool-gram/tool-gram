@@ -7,6 +7,7 @@
 Prepaid, no card on file, from $2. Unused balance is refundable to the wallet you paid from.
 
 - [API docs](https://toolgram.app/docs)
+- [Python package](https://pypi.org/project/toolgram/)
 - [Models and live prices](https://toolgram.app/models)
 - [Status](https://toolgram.app/status)
 - [Examples and quick start](https://github.com/tool-gram/toolgram-api)
